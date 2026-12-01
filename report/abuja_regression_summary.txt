@@ -1,0 +1,107 @@
+===== Outcome: Skilled_Birth_Attendance =====
+                               OLS Regression Results                               
+====================================================================================
+Dep. Variable:     Skilled_Birth_Attendance   R-squared:                       0.980
+Model:                                  OLS   Adj. R-squared:                  0.973
+Method:                       Least Squares   F-statistic:                     42.32
+Date:                      Thu, 26 Nov 2026   Prob (F-statistic):            0.00738
+Time:                              13:01:26   Log-Likelihood:                -14.005
+No. Observations:                         5   AIC:                             32.01
+Df Residuals:                             3   BIC:                             31.23
+Df Model:                                 1                                         
+Covariance Type:                        HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const            -9.0500     11.875     -0.762      0.446     -32.324      14.224
+Quintile_Rank    19.7500      3.036      6.505      0.000      13.799      25.701
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   1.892
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.428
+Skew:                          -0.096   Prob(JB):                        0.807
+Kurtosis:                       1.579   Cond. No.                         8.37
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+===== Outcome: Skilled_ANC =====
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:            Skilled_ANC   R-squared:                       0.995
+Model:                            OLS   Adj. R-squared:                  0.993
+Method:                 Least Squares   F-statistic:                     310.4
+Date:                Thu, 26 Nov 2026   Prob (F-statistic):           0.000399
+Time:                        13:01:26   Log-Likelihood:                -9.0665
+No. Observations:                   5   AIC:                             22.13
+Df Residuals:                       3   BIC:                             21.35
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const            21.3500      2.163      9.869      0.000      17.110      25.590
+Quintile_Rank    14.8700      0.844     17.619      0.000      13.216      16.524
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   2.704
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.642
+Skew:                           0.749   Prob(JB):                        0.726
+Kurtosis:                       2.087   Cond. No.                         8.37
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+===== Outcome: Modern_CPR_Married =====
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:     Modern_CPR_Married   R-squared:                       0.979
+Model:                            OLS   Adj. R-squared:                  0.972
+Method:                 Least Squares   F-statistic:                     64.14
+Date:                Thu, 26 Nov 2026   Prob (F-statistic):            0.00406
+Time:                        13:01:26   Log-Likelihood:                -8.1213
+No. Observations:                   5   AIC:                             20.24
+Df Residuals:                       3   BIC:                             19.46
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const            -2.1300      2.901     -0.734      0.463      -7.816       3.556
+Quintile_Rank     5.9100      0.738      8.008      0.000       4.464       7.356
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   2.380
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.570
+Skew:                           0.062   Prob(JB):                        0.752
+Kurtosis:                       1.351   Cond. No.                         8.37
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+===== Outcome: Unmet_Need_Married =====
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:     Unmet_Need_Married   R-squared:                       0.109
+Model:                            OLS   Adj. R-squared:                 -0.188
+Method:                 Least Squares   F-statistic:                   0.09804
+Date:                Thu, 26 Nov 2026   Prob (F-statistic):              0.775
+Time:                        13:01:26   Log-Likelihood:                -10.714
+No. Observations:                   5   AIC:                             25.43
+Df Residuals:                       3   BIC:                             24.65
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const            22.5500      4.227      5.335      0.000      14.266      30.834
+Quintile_Rank    -0.5100      1.629     -0.313      0.754      -3.702       2.682
+==============================================================================
+Omnibus:                          nan   Durbin-Watson:                   1.615
+Prob(Omnibus):                    nan   Jarque-Bera (JB):                0.524
+Skew:                           0.003   Prob(JB):                        0.770
+Kurtosis:                       1.414   Cond. No.                         8.37
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
