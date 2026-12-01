@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+authors:
+  - family-names: Okoro
+    given-names: Emmanuel Chijioke
+title: "Addressing Maternal Health and Fertility Disparities Between Abuja's Municipal Core and Satellite Area Councils"
+version: "1.0"
+date-released: "2026-11-26"
+repository-code: "https://github.com/YOUR_USERNAME/Abuja-maternal-health-policy-python-analysis"
+license: MIT
+abstract: "This repository hosts code, data, and results for a policy paper analyzing maternal health and fertility gaps between Abuja's municipal core (AMAC) and the five satellite area councils, using Nigeria Demographic and Health Survey (NDHS) 2018 and 2023-24 data."
+keywords:
+  - maternal health
+  - fertility
+  - family planning
+  - Abuja
+  - Nigeria
+  - NDHS
