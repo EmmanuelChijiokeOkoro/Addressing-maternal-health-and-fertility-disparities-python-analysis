@@ -11,7 +11,7 @@ by Okoro Emmanuel Chijioke (see `report/`).
 ## Quick Start
 
 ```bash
-git clone https://github.com/<EmmanuelChijiokeOkoro>/Addressing-maternal-health-and-fertility-disparities-python-analysis.git
+git clone https://github.com/EmmanuelChijiokeOkoro/Addressing-maternal-health-and-fertility-disparities-python-analysis.git
 cd Abuja-maternal-health-policy-python-analysis
 
 # Create virtual environment
