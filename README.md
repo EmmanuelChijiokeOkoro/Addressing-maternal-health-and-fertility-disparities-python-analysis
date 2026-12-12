@@ -1,10 +1,13 @@
-**Addressing Maternal Health and Fertility Disparities Between Abuja's Municipal Core and Satellite Area Councils**
+# Addressing Maternal Health and Fertility Disparities Between Abuja's Municipal Core and Satellite Area Councils
 
-**Author: Okoro Emmanuel Chijioke, Population and Development, HSE University Moscow**
+**Author:** Okoro Emmanuel Chijioke, Population and Development, HSE University Moscow
 
-Type: Policy paper with reproducible Python analysis (November 2026)
+**Type:** Policy paper with reproducible Python analysis (November 2026)
+
 ---
-Overview
+
+## Overview
+
 On average, FCT-Abuja does much better than the rest of Nigeria on maternal health. This project asks whether that average hides gaps between the Abuja Municipal Area Council (AMAC) and the five satellite area councils: Abaji, Bwari, Gwagwalada, Kuje and Kwali.
 The analysis uses the Nigeria Demographic and Health Survey (NDHS) 2018 and 2023-24, 2022 population projections for the FCT, and published data on the FCT Health Insurance Scheme (FHIS). It ends with a recommended policy option for the FCT Administration.
 Research questions
