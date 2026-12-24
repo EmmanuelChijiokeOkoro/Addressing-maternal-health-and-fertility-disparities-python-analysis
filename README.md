@@ -206,3 +206,9 @@ The full reference list is in the policy paper in `report/`.
 ## Citation
 
 Okoro, E. C. (2026). *Addressing maternal health and fertility disparities between Abuja's municipal core and satellite area councils* [Policy paper and Python analysis]. HSE University.
+
+## LLM Use
+
+I used Claude by Anthropic, which is an AI assistant to help write and debug the python code, data processing in the analysis. I went ahead to review the code and ran it and help explain the python code to me step by step.
+
+AI assistant was not used in writing the article, the interpretation of the results or its reference as it is an original policy paper written by me.
